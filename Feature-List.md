@@ -30,10 +30,10 @@
 
 ## Bonus Features
 
-## 8. Facebook login (08/21, 1 day)
+## 8. Facebook login (08/21, 1/2 day)
 - Users have the option to login via Facebook 
 
-## 9. Sidebar Bills (08/21, 1 day)
+## 9. Sidebar Bills (08/21, 1/2 day)
 - Display bills on the sidebar that had recent actions.
 
 ## 10. Bill Summarization (08/22, 1 day)

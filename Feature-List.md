@@ -26,7 +26,7 @@
 - Users can search for specific remarks using text.
 - Users can search for other users through text to see that user's profile and remarks.
 
-## 7. Production README (08/20, 0.5 days)
+## 7. Production README (08/20, 1 day)
 
 ## Bonus Features
 

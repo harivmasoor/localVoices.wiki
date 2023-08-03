@@ -6,6 +6,7 @@
 
 ## 2. New Account Creation, Login, and Guest/Demo Login (08/12, 2 days)
 - Users can sign up, sign in, log out.
+- Users have the option to login via another authentication method(TBD: google, apple, or twitter)
 - Users can use a demo login to try the site.
 - Users can't use certain features without logging in (creating remarks & upvoting).
 

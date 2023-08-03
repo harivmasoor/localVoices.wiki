@@ -6,7 +6,6 @@
 
 ## 2. New Account Creation, Login, and Guest/Demo Login (08/12, 2 days)
 - Users can sign up, sign in, log out.
-- Users have the option to login via another authentication method(TBD: google, apple, or twitter)
 - Users can use a demo login to try the site.
 - Users can't use certain features without logging in (creating remarks & upvoting).
 
@@ -31,20 +30,23 @@
 
 ## Bonus Features
 
-## 8. Sidebar Bills (08/21, 1 day)
+## 8. Facebook login (08/21, 1 day)
+- Users have the option to login via Facebook 
+
+## 9. Sidebar Bills (08/21, 1 day)
 - Display bills on the sidebar that had recent actions.
 
-## 9. Bill Summarization (08/22, 1 day)
+## 10. Bill Summarization (08/22, 1 day)
 - Provide a summary of the bill, its action, and key stakeholders in 300 words or less.
 
-## 10. Share & Comment on Bills (08/23, 1 day)
+## 11. Share & Comment on Bills (08/23, 1 day)
 - Users can share a bill and add their commentary to it.
 
-## 11. Local Government Officials Info (08/24, 1 day)
+## 12. Local Government Officials Info (08/24, 1 day)
 - Users' profiles will include details of their local government officials, including bios and contact information.
 
-## 12. User Homepage Segmentation (08/25, 1 day)
+## 13. User Homepage Segmentation (08/25, 1 day)
 - Segment user homepages based on the state they reside in.
 
-## 13. Explore Tab Features (08/26, 1 day)
+## 14. Explore Tab Features (08/26, 1 day)
 - In the explore tab, users can view feeds related to federal legislation or feeds specific to different states.

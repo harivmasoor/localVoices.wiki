@@ -45,8 +45,11 @@
 ## 12. Local Government Officials Info (08/24, 1 day)
 - Users' profiles will include details of their local government officials, including bios and contact information.
 
-## 13. User Homepage Segmentation (08/25, 1 day)
+## 13. WorldID Login (08/25, 1 day)
+- Users' can login using WorldID
+
+## 14. User Homepage Segmentation (08/26, 1 day)
 - Segment user homepages based on the state they reside in.
 
-## 14. Explore Tab Features (08/26, 1 day)
+## 15. Explore Tab Features (08/27, 1 day)
 - In the explore tab, users can view feeds related to federal legislation or feeds specific to different states.

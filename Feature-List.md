@@ -1,15 +1,15 @@
 # localVoices Feature List
 
-**localVoices**, a legislative discussion platform, allows users to create and share remarks related to state and federal legislation which can be viewed and upvoted by other users.
+**localVoices** is a discussion platform that allows users to create and share remarks related to state and federal legislation which can be viewed and upvoted by other users.
 
 ## 1. Hosting (08/11/2023)
 
 ## 2. New Account Creation, Login, and Guest/Demo Login (08/12, 2 days)
 - Users can sign up, sign in, log out.
 - Users can use a demo login to try the site.
-- Users can't use certain features without logging in (creating legislative remarks & upvoting).
+- Users can't use certain features without logging in (creating remarks & upvoting).
 
-## 3. Legislative Remarks (08/14, 2 days)
+## 3. Remarks (08/14, 2 days)
 - Logged in users can create remarks.
 - Users can view a list of remarks.
 - Logged in users can edit their own remarks.
@@ -30,20 +30,20 @@
 
 ## Bonus Features
 
-## 8. Sidebar Bills (08/20.5, 0.5 days)
+## 8. Sidebar Bills (08/21, 1 day)
 - Display bills on the sidebar that had recent actions.
 
-## 9. Bill Summarization (08/21, 0.5 days)
+## 9. Bill Summarization (08/22, 1 day)
 - Provide a summary of the bill, its action, and key stakeholders in 300 words or less.
 
-## 10. Share & Comment on Bills (08/21.5, 0.5 days)
+## 10. Share & Comment on Bills (08/23, 1 day)
 - Users can share a bill and add their commentary to it.
 
-## 11. Local Government Officials Info (08/22, 0.5 days)
+## 11. Local Government Officials Info (08/24, 1 day)
 - Users' profiles will include details of their local government officials, including bios and contact information.
 
-## 12. User Homepage Segmentation (08/22.5, 0.5 days)
+## 12. User Homepage Segmentation (08/25, 1 day)
 - Segment user homepages based on the state they reside in.
 
-## 13. Explore Tab Features (08/23, 0.5 days)
-- In the explore tab, users can view feeds related to federal legislation or feeds specific to different state legislation.
+## 13. Explore Tab Features (08/26, 1 day)
+- In the explore tab, users can view feeds related to federal legislation or feeds specific to different states.

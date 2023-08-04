@@ -8,9 +8,9 @@
         email: "john@example.com",
         profilePicture: null,
         zipcode: "90210",
-        stateResidence: "CA"
+        stateResidence: "CA",
         worldID: "uniqueWorldID_12345", // null or unique identifier from WorldID system
-        worldIDAuthenticated: true, // true if signed up or logged in via WorldID
+        worldIDAuthenticated: true // true if signed up or logged in via WorldID
       },
       25: {
         id: 25,
@@ -18,9 +18,9 @@
         email: "jane@example.com",
         profilePicture: "https://example.com/jane.jpg",
         zipcode: "10001",
-        stateResidence: "NY"
+        stateResidence: "NY",
         worldID: null,
-        worldIDAuthenticated: false,
+        worldIDAuthenticated: false
       }
     },
     remarks: {

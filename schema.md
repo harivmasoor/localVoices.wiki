@@ -11,6 +11,8 @@
 | `profile_picture` | string | optional (URL or binary data) |
 | `zipcode` | string | indexed |
 | `state_residence` | string | not null, indexed |
+| `worldID` | string | indexed, unique |
+| `worldID_authenticated ` | boolean | default: false |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 

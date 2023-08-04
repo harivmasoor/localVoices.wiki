@@ -92,7 +92,7 @@
   },
   ui: {
     loading: false,
-    modal: false
+    modal: false,
     worldIDAuthenticated: false // transient state property
   },
   errors: {

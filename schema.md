@@ -94,3 +94,27 @@
 |:----------------|:-------------:|:-----------:|
 | `official_id` | bigint | not null, indexed, foreign key |
 | `user_id` | bigint | not null, indexed, foreign key |
+
+---
+
+## `polls`
+| **column name** | **data type** | **details** |
+|:----------------|:-------------:|:-----------:|
+| `id` | bigint | not null, primary key |
+| `bill_id` | bigint | not null, indexed, foreign key |
+| `yes_votes` | integer | default: 0 |
+| `no_votes` | integer | default: 0 |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+---
+
+## `poll_votes`
+| **column name** | **data type** | **details** |
+|:----------------|:-------------:|:-----------:|
+| `id` | bigint | not null, primary key |
+| `user_id` | bigint | not null, indexed, foreign key |
+| `poll_id` | bigint | not null, indexed, foreign key |
+| `vote_choice` | string | not null (either 'Yes' or 'No') |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |

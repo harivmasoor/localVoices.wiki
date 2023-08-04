@@ -14,6 +14,15 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- index on `username`, unique: true
+- index on `email`, unique: true
+- index on `session_token`, unique: true
+- has many `remarks`
+- has many `comments`
+- has many `upvotes`
+- has many `shared_bills`
+- has many `poll_votes`
+
 ---
 
 ## `remarks`
@@ -24,6 +33,10 @@
 | `author_id` | bigint | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+- `author_id` references `users`
+- has many `comments`
+- has many `upvotes`
 
 ---
 
@@ -37,6 +50,10 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- `author_id` references `users`
+- `remark_id` references `remarks`
+- has many `upvotes`
+
 ---
 
 ## `upvotes`
@@ -48,6 +65,9 @@
 | `upvotable_type` | string | not null, indexed | 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+- `user_id` references `users`
+- Polymorphic association with `remarks` and `comments`
 
 ---
 
@@ -62,6 +82,10 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- index on `state`
+- has one `poll`
+- has many `shared_bills`
+
 ---
 
 ## `shared_bills`
@@ -73,6 +97,10 @@
 | `commentary` | text | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+- `user_id` references `users`
+- `bill_id` references `bills`
+- has many `upvotes`
 
 ---
 
@@ -87,6 +115,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- index on `state`
+- has many `users` through `officials_users`
+
 ---
 
 ## `officials_users`
@@ -94,6 +125,9 @@
 |:----------------|:-------------:|:-----------:|
 | `official_id` | bigint | not null, indexed, foreign key |
 | `user_id` | bigint | not null, indexed, foreign key |
+
+- `official_id` references `officials`
+- `user_id` references `users`
 
 ---
 
@@ -107,6 +141,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- `bill_id` references `bills`
+- has many `poll_votes`
+
 ---
 
 ## `poll_votes`
@@ -118,3 +155,6 @@
 | `vote_choice` | string | not null (either 'Yes' or 'No') |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+- `user_id` references `users`
+- `poll_id` references `polls`

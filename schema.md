@@ -11,8 +11,10 @@
 | `profile_picture` | string | optional (URL or binary data) |
 | `zipcode` | string | indexed |
 | `state_residence` | string | not null, indexed |
-| `worldID` | string | indexed, unique |
-| `worldID_authenticated ` | boolean | default: false |
+| `worldID_sub` | string | indexed, unique (World ID unique identifier) |
+| `worldID_token` | string | (Stored token for World ID authentication) |
+| `worldID_refresh_token` | string | (Stored refresh token for World ID authentication) |
+| `worldID_token_expiry` | datetime | (Stored refresh token for World ID authentication) |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 

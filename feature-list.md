@@ -70,3 +70,7 @@
 ## 20. Explore Tab Features (08/30, 1 day)
 - In the explore tab, users can view feeds related to federal legislation or feeds specific to different states.
 
+## 21. Ongoing Poll for Every Bill (Date TBD, 1 day)
+- Every bill in the sidebar has an ongoing "Yes" or "No" poll.
+- Users can vote on the poll to express their support or opposition to a bill.
+

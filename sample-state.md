@@ -93,6 +93,7 @@
   ui: {
     loading: false,
     modal: false
+    worldIDAuthenticated: false // transient state property
   },
   errors: {
     login: ["Incorrect username/password combination"],

@@ -61,8 +61,8 @@
 ## 17. Local Government Officials Info (08/27, 1 day)
 - Users' profiles will include details of their local government officials, including bios and contact information.
 
-## 18. WorldID Login (08/28, 1 day)
-- Users' can login using WorldID
+## 18. WorldID Login for secondary polls (08/28, 1 day)
+- User's have a poll that they can verify users with are real
 
 ## 19. User Homepage Segmentation (08/29, 1 day)
 - Segment user homepages based on the state they reside in.

@@ -9,8 +9,8 @@
         profilePicture: null,
         zipcode: "90210",
         stateResidence: "CA",
-        worldID: "uniqueWorldID_12345", // null or unique identifier from WorldID system
-        worldIDAuthenticated: true // true if signed up or logged in via WorldID
+        worldID: "uniqueWorldID_12345",
+        worldIDAuthenticated: true
       },
       25: {
         id: 25,
@@ -97,7 +97,7 @@
   ui: {
     loading: false,
     modal: false,
-    worldIDAuthenticated: false // transient state property
+    worldIDAuthenticated: false 
   },
   errors: {
     login: ["Incorrect username/password combination"],

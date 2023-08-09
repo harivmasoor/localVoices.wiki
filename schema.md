@@ -8,13 +8,8 @@
 | `email` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
-| `profile_picture` | string | optional (URL or binary data) |
 | `zipcode` | string | indexed |
 | `state_residence` | string | not null, indexed |
-| `worldID_sub` | string | indexed, unique (World ID unique identifier) |
-| `worldID_token` | string | (Stored token for World ID authentication) |
-| `worldID_refresh_token` | string | (Stored refresh token for World ID authentication) |
-| `worldID_token_expiry` | datetime | (Stored refresh token for World ID authentication) |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -23,7 +18,7 @@
 - index on `session_token`, unique: true
 - has many `remarks`
 - has many `comments`
-- has many `upvotes`
+- has many `likes`
 - has many `shared_bills`
 - has many `poll_votes`
 
@@ -34,13 +29,22 @@
 |:----------------|:-------------:|:-----------:|
 | `id` | bigint | not null, primary key |
 | `body` | text | not null |
+| `image_url` | string | optional (URL from AWS S3) |
+| `location` | string | optional |
+| `poll_id` | bigint | optional, indexed, foreign key |
+| `event_details` | text | optional |
 | `author_id` | bigint | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `author_id` references `users`
 - has many `comments`
-- has many `upvotes`
+- has many `likes`
+
+---
+
+## `comments`
+... [rest of the schema remains unchanged] ...
 
 ---
 

@@ -51,6 +51,8 @@
         upvotableType: "Remark"
       }
     },
+
+####### BONUS FEATURES #######
     bills: {
       1: {
         id: 1,

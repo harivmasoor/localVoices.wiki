@@ -9,9 +9,6 @@
 + `/signup`
   + `SessionForm`
 
-+ `/demo`
-  + `DemoLogin`
-
 + `/dashboard`
   + `DashboardComponent`
     + `RemarkIndex`
@@ -26,16 +23,6 @@
     + `UserSharedBills`
       + `SharedBillItem`
 
-+ `/remarks/new`
-  + `RemarkForm`
-
-+ `/remarks/:remarkId`
-  + `RemarkShow`
-    + `CommentIndex`
-      + `CommentIndexItem`
-
-+ `/remarks/:remarkId/edit`
-  + `RemarkForm`
 
 #### BONUS FEATURES ####
 

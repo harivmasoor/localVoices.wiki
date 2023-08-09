@@ -37,7 +37,7 @@
 + `/remarks/:remarkId/edit`
   + `RemarkForm`
 
-##BONUS FEATURES
+## BONUS FEATURES
 
 + `/bills`
   + `BillIndex`

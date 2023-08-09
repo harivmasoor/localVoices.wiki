@@ -14,25 +14,24 @@
 - Users can view a list of remarks.
 - Logged in users can edit their own remarks.
 
-## 4. Upvotes (08/14, 1 day)
-- Logged in users can 'upvote' remarks.
+## 4. Likes, Comments, & Shares (08/14, 1 day)
+- Logged in users can like, comment, or share remarks.
 - The upvote count is displayed for each remark.
 
 ## 5. Dashboard and Profile (08/15, 1 day)
 - Users have a private dashboard of other users' remarks.
 - Users have a public profile of their own remarks.
 
-## 6. Search Remarks & Users (08/16, 1 day)
-- Users can search for specific remarks using text.
+## 6. Search Users (08/16, 1 day)
 - Users can search for other users through text to see that user's profile and remarks.
 
 ## 7. Production README (08/17, 1 day)
 
-## Bonus Features
-
-## 8. User Follow System (08/18, 1 day)
-- Users can follow other users to see their remarks and shared bills in their feed.
+## 8. User Connect System (08/18, 1 day)
+- Users can connect with other users to see their remarks 
 - Users can view a list of who they're following and who's following them.
+
+## Bonus Features
 
 ## 9. User Notifications (08/19, 1 day)
 - Users receive notifications for certain activities, like when someone upvotes their remark or when someone they follow posts a new remark.

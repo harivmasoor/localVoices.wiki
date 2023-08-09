@@ -34,6 +34,7 @@
 + `POST /api/upvotes` - upvote a remark or comment
 + `DELETE /api/upvotes/:id` - remove an upvote
 
+#### `BONUS ROUTES` ####
 #### `bills`
 + `GET /api/bills` - returns a list of bills (filtered by `data`/`params`)
 + `GET /api/bills/:id` - returns details of a specific bill

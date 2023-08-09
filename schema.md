@@ -73,6 +73,7 @@
 - `user_id` references `users`
 - Polymorphic association with `remarks` and `comments`
 
+#### BONUS FEATURES ####
 ---
 
 ## `bills`

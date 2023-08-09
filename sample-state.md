@@ -6,21 +6,15 @@
         id: 11,
         username: "john_doe",
         email: "john@example.com",
-        profilePicture: null,
         zipcode: "90210",
-        stateResidence: "CA",
-        worldID: "uniqueWorldID_12345",
-        worldIDAuthenticated: true
+        stateResidence: "CA"
       },
       25: {
         id: 25,
         username: "jane_doe",
         email: "jane@example.com",
-        profilePicture: "https://example.com/jane.jpg",
         zipcode: "10001",
-        stateResidence: "NY",
-        worldID: null,
-        worldIDAuthenticated: false
+        stateResidence: "NY"
       }
     },
     remarks: {
@@ -43,16 +37,36 @@
         remarkId: 1
       }
     },
-    upvotes: {
+    likes: {
       1: {
         id: 1,
         userId: 25,
-        upvotableId: 1,
-        upvotableType: "Remark"
+        likeableId: 1,
+        likeableType: "Remark"
       }
+      // ... additional likes ...
+    },
+    reactions: {
+      1: {
+        id: 1,
+        userId: 25,
+        reactionType: "love",
+        reactableId: 1,
+        reactableType: "Remark"
+      }
+      // ... additional reactions ...
+    },
+    connections: {
+      1: {
+        id: 1,
+        requesterId: 11,
+        requestedId: 25,
+        status: "connected"
+      }
+      // ... additional connections ...
     },
 
-####### BONUS FEATURES #######
+    // BONUS FEATURES
     bills: {
       1: {
         id: 1,
@@ -96,17 +110,20 @@
       }
     }
   },
+
   ui: {
     loading: false,
-    modal: false,
-    worldIDAuthenticated: false 
+    modal: false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     remarkForm: ["Remark body cannot be blank"]
   },
+
   session: {
     currentUserId: 25
   }
 }
+
 ```

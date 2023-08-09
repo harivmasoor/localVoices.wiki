@@ -34,7 +34,7 @@
 - `POST /api/likes` - *like a remark or comment*
 - `DELETE /api/likes/:id` - *remove a like*
 
-###### **Search**
+##### **Search**
 - `GET /api/search/users` - *search for users using text*
 
 ##### **Bonus Routes**

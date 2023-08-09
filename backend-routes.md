@@ -9,7 +9,7 @@
 - `GET /api/users` - *returns user information for the User Search feature*
 - `POST /api/users` - *sign up*
 - `PATCH /api/users/:id` - *update user settings & preferences*
-- `GET /api/users/:id` - *returns a user's profile, including connections
+- `GET /api/users/:id` - *returns a user's profile, including connections*
 - `POST /api/users/:id/connections` - *connect with a user*
 - `DELETE /api/users/:id/connections` - *disconnect from a user*
 

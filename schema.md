@@ -19,6 +19,8 @@
 - has many `remarks`
 - has many `comments`
 - has many `likes`
+- has many `shares`
+- has many `reactions`
 - has many `shared_bills`
 - has many `poll_votes`
 
@@ -40,11 +42,8 @@
 - `author_id` references `users`
 - has many `comments`
 - has many `likes`
-
----
-
-## `comments`
-... [rest of the schema remains unchanged] ...
+- has many `shares`
+- has many `reactions`
 
 ---
 
@@ -60,25 +59,71 @@
 
 - `author_id` references `users`
 - `remark_id` references `remarks`
-- has many `upvotes`
+- has many `likes`
+- has many `reactions`
 
 ---
 
-## `upvotes`
+## `likes`
 | **column name** | **data type** | **details** |
 |:----------------|:-------------:|:-----------:|
 | `id` | bigint | not null, primary key |
 | `user_id` | bigint | not null, indexed, foreign key |
-| `upvotable_id` | bigint | not null, indexed |
-| `upvotable_type` | string | not null, indexed | 
+| `likeable_id` | bigint | not null, indexed |
+| `likeable_type` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `user_id` references `users`
 - Polymorphic association with `remarks` and `comments`
 
-## BONUS FEATURES
 ---
+
+## `shares`
+| **column name** | **data type** | **details** |
+|:----------------|:-------------:|:-----------:|
+| `id` | bigint | not null, primary key |
+| `user_id` | bigint | not null, indexed, foreign key |
+| `shareable_id` | bigint | not null, indexed |
+| `shareable_type` | string | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+- `user_id` references `users`
+- Polymorphic association with `remarks` and `comments`
+
+---
+
+## `reactions`
+| **column name** | **data type** | **details** |
+|:----------------|:-------------:|:-----------:|
+| `id` | bigint | not null, primary key |
+| `user_id` | bigint | not null, indexed, foreign key |
+| `reaction_type` | string | not null |
+| `reactable_id` | bigint | not null, indexed |
+| `reactable_type` | string | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+- `user_id` references `users`
+- Polymorphic association with `remarks` and `comments`
+
+---
+
+## `connections`
+| **column name** | **data type** | **details** |
+|:----------------|:-------------:|:-----------:|
+| `id` | bigint | not null, primary key |
+| `user_id` | bigint | not null, indexed, foreign key |
+| `connection_id` | bigint | not null, indexed, foreign key |
+| `status` | string | not null (e.g., 'pending', 'connected', 'declined') |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+- `user_id` references `users`
+- `connection_id` references `users`
+
+## BONUS FEATURES
 
 ## `bills`
 | **column name** | **data type** | **details** |
@@ -109,7 +154,7 @@
 
 - `user_id` references `users`
 - `bill_id` references `bills`
-- has many `upvotes`
+- has many `likes`
 
 ---
 
@@ -147,11 +192,8 @@
 | `bill_id` | bigint | not null, indexed, foreign key |
 | `yes_votes` | integer | default: 0 |
 | `no_votes` | integer | default: 0 |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
 
 - `bill_id` references `bills`
-- has many `poll_votes`
 
 ---
 
@@ -161,9 +203,11 @@
 | `id` | bigint | not null, primary key |
 | `user_id` | bigint | not null, indexed, foreign key |
 | `poll_id` | bigint | not null, indexed, foreign key |
-| `vote_choice` | string | not null (either 'Yes' or 'No') |
+| `vote` | boolean | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `user_id` references `users`
 - `poll_id` references `polls`
+
+

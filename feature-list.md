@@ -23,7 +23,7 @@
 - Users have a public profile of their own remarks.
 
 ## 6. Search Users (08/16, 1 day)
-- Users can search for other users through text to see that user's profile and remarks.
+- Users can search for other users through text to see that user's profile.
 
 ## 7. Production README (08/17, 1 day)
 

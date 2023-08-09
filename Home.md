@@ -6,3 +6,4 @@ Welcome to the localVoices wiki!
 - [Schema](https://github.com/harivmasoor/localVoices/wiki/schema)
 - [Sample State](https://github.com/harivmasoor/localVoices/wiki/sample-state)
 - [Backend Routes](https://github.com/harivmasoor/localVoices/wiki/backend-routes)
+- [Frontend Routes and Components](https://github.com/harivmasoor/localVoices/wiki/frontend-routes)

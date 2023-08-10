@@ -8,8 +8,8 @@
 - POST /api/users - sign up
 - PATCH /api/users/:id - update user settings & preferences
 - GET /api/users/:id - returns a user's profile
-- GET /api/users/connections?user_id=:userId - returns a list of connections for a specific user
-- GET /api/users/connecting?user_id=:userId - returns a list of users being connected by a specific user
+- GET /api/users/connections - returns a list of connections for a specific user, requires a parameter of userId
+- GET /api/users/connecting - returns a list of users being connected by a specific user, requires a parameter of userId
 
 ### session
 - GET /api/session - restore session
@@ -24,7 +24,7 @@
 - DELETE /api/remarks/:id - remove a remark by its author
 
 ### comments
-- GET /api/comments?remark_id=:remarkId - returns comments for a specific remark
+- GET /api/comments - returns comments for a specific remark, requires a parameter of remarkId
 - POST /api/comments - create a comment
 - DELETE /api/comments/:id - remove a comment by its author
 
@@ -48,7 +48,7 @@
 - GET /api/officials/:id - returns details of a specific official
 
 ### polls
-- GET /api/polls?bill_id=:billId - get polls related to a bill
+- GET /api/polls - get polls related to a bill, requires a billId
 - POST /api/polls - create a poll for a bill
 - PATCH /api/polls/:id - update poll's yes/no count
 - DELETE /api/polls/:id - remove a poll
@@ -62,7 +62,7 @@
 - DELETE /api/notifications/:id - remove a notification
 
 ### messages
-- GET /api/messages?recipient_id=:userId - returns direct messages for the logged-in user
+- GET /api/messages - returns direct messages for the logged-in user, requires a recipient/userId
 - POST /api/messages - send a direct message
 - DELETE /api/messages/:id - remove a message
 

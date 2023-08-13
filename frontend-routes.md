@@ -6,9 +6,6 @@
 + `/login`
   + `SessionForm`
 
-+ `/signup`
-  + `SessionForm`
-
 + `/dashboard`
   + `DashboardComponent`
     + `RemarkIndex`

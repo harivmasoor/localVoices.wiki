@@ -19,8 +19,7 @@
 - The upvote count is displayed for each remark.
 
 ## 5. Dashboard and Profile (08/15, 1 day)
-- Users have a private dashboard of other users' remarks.
-- Users have a public profile of their own remarks.
+-Clean up the home page of the user
 
 ## 6. Search Users (08/16, 1 day)
 - Users can search for other users through text to see that user's profile.
